@@ -63,8 +63,10 @@ server.use((req, res) => {
     res.status(404).sendFile(path.join(__dirname, 'Public', '404.html'));
 });
 
-server.listen(port, () => {
-    console.log(`🚀 Server is running perfectly on port ${port}`);
-});
+if (process.env.VERCEL !== '1') {
+    server.listen(port, () => {
+        console.log(`🚀 Server is running perfectly on port ${port}`);
+    });
+}
 
 export default server;
