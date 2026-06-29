@@ -23,8 +23,7 @@
       "dest": "backend/Server/api/app.js"
     },
     {
-      "src": "/assets/(.*)",
-      "dest": "/assets/$1"
+      "handle": "filesystem"
     },
     {
       "src": "/(.*)",
